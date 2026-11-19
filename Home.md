@@ -1,3 +1,5 @@
+## AI Provider LiteLLM
+
 Connect Backdrop’s AI features to models served through a LiteLLM proxy. Use one proxy address to reach models from several services. Use it for chat, text generation, and search embeddings. Vision and tool calling depend on the model and proxy configuration.
 
 ## Set up
